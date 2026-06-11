@@ -1,0 +1,160 @@
+.certificate-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #667eea;
+  text-decoration: none;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+  &:hover {
+    gap: 0.75rem;
+  }
+}
+
+.certificate-container {
+  display: flex;
+  justify-content: center;
+}
+
+.certificate-frame {
+  background: white;
+  border: 3px solid #d4af37;
+  border-radius: 8px;
+  padding: 3rem 2rem;
+  max-width: 800px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  position: relative;
+}
+
+.certificate-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #d4af37;
+  color: #667eea;
+}
+
+.certificate-header h1 {
+  margin: 0.5rem 0 0 0;
+  font-size: 2rem;
+  color: #333;
+}
+
+.certificate-body {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.cert-label {
+  color: #666;
+  font-size: 1rem;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.certificate-body .student-name {
+  font-size: 2rem;
+  color: #333;
+  margin: 1rem 0;
+  font-style: italic;
+  font-weight: 300;
+}
+
+.cert-title {
+  font-size: 1.3rem;
+  color: #667eea;
+  margin: 1rem 0;
+}
+
+.cert-description {
+  color: #666;
+  font-size: 1rem;
+  margin: 2rem 0;
+  line-height: 1.6;
+}
+
+.cert-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 2rem 0;
+  padding: 2rem 0;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detail-item .label {
+  color: #999;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.detail-item .value {
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.signature-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+  padding-top: 2rem;
+}
+
+.signature {
+  text-align: center;
+}
+
+.signature-name {
+  border-top: 2px solid #333;
+  padding-top: 0.5rem;
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.signature-title {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0 0;
+}
+
+.certificate-footer {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .certificate-frame {
+    padding: 2rem 1rem;
+  }
+
+  .cert-details {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .certificate-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .certificate-body .student-name {
+    font-size: 1.5rem;
+  }
+}

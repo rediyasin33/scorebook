@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <rect width="1200" height="1200" rx="240" fill="#FFFFFF" />
+  <!-- Scorebook cover -->
+  <rect x="280" y="260" width="640" height="680" rx="72" fill="#1E293B" stroke="#38BDF8" stroke-width="24" />
+  <!-- Binding rings -->
+  <circle cx="320" cy="340" r="26" fill="#0F172A" stroke="#38BDF8" stroke-width="10" />
+  <circle cx="320" cy="460" r="26" fill="#0F172A" stroke="#38BDF8" stroke-width="10" />
+  <circle cx="320" cy="580" r="26" fill="#0F172A" stroke="#38BDF8" stroke-width="10" />
+  <circle cx="320" cy="700" r="26" fill="#0F172A" stroke="#38BDF8" stroke-width="10" />
+  <circle cx="320" cy="820" r="26" fill="#0F172A" stroke="#38BDF8" stroke-width="10" />
+  <!-- Horizontal lines -->
+  <line x1="380" y1="380" x2="880" y2="380" stroke="#64748B" stroke-width="18" stroke-linecap="round" />
+  <line x1="380" y1="480" x2="880" y2="480" stroke="#64748B" stroke-width="18" stroke-linecap="round" />
+  <line x1="380" y1="580" x2="880" y2="580" stroke="#64748B" stroke-width="18" stroke-linecap="round" />
+  <line x1="380" y1="680" x2="880" y2="680" stroke="#64748B" stroke-width="18" stroke-linecap="round" />
+  <line x1="380" y1="780" x2="880" y2="780" stroke="#64748B" stroke-width="18" stroke-linecap="round" />
+  <!-- Score checkmarks -->
+  <path d="M420 370 L450 400 L500 340" stroke="#22C55E" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M420 470 L450 500 L500 440" stroke="#22C55E" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M420 570 L450 600 L500 540" stroke="#22C55E" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Subtle highlight -->
+  <rect x="300" y="280" width="600" height="80" rx="40" fill="url(#grad)" opacity="0.3" />
+  <defs>
+    <linearGradient id="grad" x1="300" y1="280" x2="900" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" />
+      <stop offset="1" stop-color="#22C55E" />
+    </linearGradient>
+  </defs>
+</svg>
